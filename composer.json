@@ -40,7 +40,8 @@
             "craftcms/plugin-installer": false,
             "pestphp/pest-plugin": true,
             "yiisoft/yii2-composer": true
-        }
+        },
+        "sort-packages": true
     },
     "scripts": {
         "test": "./vendor/bin/pest",
